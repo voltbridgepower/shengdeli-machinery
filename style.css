@@ -49,3 +49,8 @@
 .market-price strong{font-size:14px;color:#415d36;font-weight:700}
 .price-unlisted{color:#526356;font-size:12px}
 @media(max-width:540px){.product-pricing{padding:12px 14px}.pricing-note{font-size:12px}}
+
+/* Preserve small quotation images at their native resolution rather than enlarging them. */
+.product-img.catalog-reference img{object-fit:scale-down}
+.photo-note{display:block;margin:8px 14px 0;color:#738075;font-size:10px;line-height:1.4}
+.photo-note[hidden]{display:none}
