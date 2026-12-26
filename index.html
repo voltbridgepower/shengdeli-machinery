@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=video-20261226">
+<link rel="stylesheet" href="style.css?v=video-20261226-2">
 </head>
 <body>
 <header class="site-header">
@@ -39,9 +39,15 @@
 </section>
 
 <section class="section video-section" id="videos">
- <div class="section-heading"><div><p class="eyebrow" data-en="FIELD DEMONSTRATIONS" data-zh="实地作业展示">FIELD DEMONSTRATIONS</p><h2 data-en="See the machines in action." data-zh="实拍视频，看得见的作业效果。">See the machines in action.</h2></div><p data-en="Watch mowing demonstrations on grass, slopes and between trees." data-zh="观看草地、坡地和林间的实地割草作业。">Watch mowing demonstrations on grass, slopes and between trees.</p></div>
+ <div class="section-heading"><div><p class="eyebrow" data-en="FIELD DEMONSTRATIONS" data-zh="实地作业展示">FIELD DEMONSTRATIONS</p><h2 data-en="See the machines in action." data-zh="实拍视频，看得见的作业效果。">See the machines in action.</h2></div><p data-en="Watch real field demonstrations on slopes, in orchards, under bridges and in dense vegetation." data-zh="观看坡地、果园、桥下草地、茂密杂草及秸秆清理的实地作业。">Watch real field demonstrations on slopes, in orchards, under bridges and in dense vegetation.</p></div>
+ <div class="demo-filter-row" role="group" aria-label="Filter demonstration videos">
+  <button type="button" class="demo-filter active" data-demo-filter="all" aria-pressed="true" data-en="All videos (13)" data-zh="全部视频（13）">All videos (13)</button>
+  <button type="button" class="demo-filter" data-demo-filter="tracked" aria-pressed="false" data-en="Tracked mowers (10)" data-zh="履带式割草机（10）">Tracked mowers (10)</button>
+  <button type="button" class="demo-filter" data-demo-filter="wheeled" aria-pressed="false" data-en="Wheeled mowers (2)" data-zh="轮式割草机（2）">Wheeled mowers (2)</button>
+  <button type="button" class="demo-filter" data-demo-filter="field" aria-pressed="false" data-en="Crop clearing (1)" data-zh="秸秆清理（1）">Crop clearing (1)</button>
+ </div>
  <div class="demo-grid">
-  <article class="demo-card" id="demo-open-tracked">
+  <article class="demo-card" data-demo-type="tracked" id="demo-open-tracked">
     <video controls playsinline preload="none" poster="videos/demo-01.jpg" aria-label="Open-frame tracked mower — Slope mowing demonstration">
       <source src="videos/demo-01.mp4" type="video/mp4">
       <a href="videos/demo-01.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
@@ -51,7 +57,7 @@
       <div class="demo-meta"><span>0:24</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20open-frame%20tracked%20mower%20demonstration.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this mower ↗" data-zh="咨询这款设备 ↗">Inquire about this mower ↗</a></div>
     </div>
   </article>
-  <article class="demo-card" id="demo-covered-tracked">
+  <article class="demo-card" data-demo-type="tracked" id="demo-covered-tracked">
     <video controls playsinline preload="none" poster="videos/demo-02.jpg" aria-label="Covered tracked mower — Tall grass on sloping terrain">
       <source src="videos/demo-02.mp4" type="video/mp4">
       <a href="videos/demo-02.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
@@ -61,7 +67,7 @@
       <div class="demo-meta"><span>1:38</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20covered%20tracked%20mower%20demonstration.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this mower ↗" data-zh="咨询这款设备 ↗">Inquire about this mower ↗</a></div>
     </div>
   </article>
-  <article class="demo-card" id="demo-covered-tracked-2">
+  <article class="demo-card" data-demo-type="tracked" id="demo-covered-tracked-2">
     <video controls playsinline preload="none" poster="videos/demo-05.jpg" aria-label="Covered tracked mower — Field mowing and vegetation clearing">
       <source src="videos/demo-05.mp4" type="video/mp4">
       <a href="videos/demo-05.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
@@ -71,7 +77,77 @@
       <div class="demo-meta"><span>0:49</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20covered%20tracked%20mower%20demonstration.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this mower ↗" data-zh="咨询这款设备 ↗">Inquire about this mower ↗</a></div>
     </div>
   </article>
-  <article class="demo-card" id="demo-wheeled">
+  <article class="demo-card" id="demo-video-06" data-demo-type="tracked">
+    <video controls playsinline preload="none" poster="videos/demo-06.jpg" aria-label="Open-frame tracked mower — Mountain brush and fern clearing">
+      <source src="videos/demo-06.mp4" type="video/mp4">
+      <a href="videos/demo-06.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Open-frame tracked mower" data-zh="开放式履带割草机">Open-frame tracked mower</span>
+      <h3 data-en="Mountain brush and fern clearing" data-zh="山地杂草与蕨类清理">Mountain brush and fern clearing</h3>
+      <div class="demo-meta"><span>0:38</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20mountain%20brush%20and%20fern%20clearing%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" id="demo-video-07" data-demo-type="tracked">
+    <video controls playsinline preload="none" poster="videos/demo-07.jpg" aria-label="Compact tracked mower — Mowing on a steep embankment">
+      <source src="videos/demo-07.mp4" type="video/mp4">
+      <a href="videos/demo-07.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Compact tracked mower" data-zh="紧凑型履带割草机">Compact tracked mower</span>
+      <h3 data-en="Mowing on a steep embankment" data-zh="陡坡护坡除草作业">Mowing on a steep embankment</h3>
+      <div class="demo-meta"><span>0:26</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20mowing%20on%20a%20steep%20embankment%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" id="demo-video-08" data-demo-type="tracked">
+    <video controls playsinline preload="none" poster="videos/demo-08.jpg" aria-label="Open-frame tracked mower — Mowing between trees">
+      <source src="videos/demo-08.mp4" type="video/mp4">
+      <a href="videos/demo-08.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Open-frame tracked mower" data-zh="开放式履带割草机">Open-frame tracked mower</span>
+      <h3 data-en="Mowing between trees" data-zh="林间草地清理">Mowing between trees</h3>
+      <div class="demo-meta"><span>1:24</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20mowing%20between%20trees%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" id="demo-video-09" data-demo-type="tracked">
+    <video controls playsinline preload="none" poster="videos/demo-09.jpg" aria-label="Open-frame tracked mower — Clearing a path through tall grass">
+      <source src="videos/demo-09.mp4" type="video/mp4">
+      <a href="videos/demo-09.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Open-frame tracked mower" data-zh="开放式履带割草机">Open-frame tracked mower</span>
+      <h3 data-en="Clearing a path through tall grass" data-zh="高草地通道清理">Clearing a path through tall grass</h3>
+      <div class="demo-meta"><span>1:14</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20clearing%20a%20path%20through%20tall%20grass%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" id="demo-video-10" data-demo-type="tracked">
+    <video controls playsinline preload="none" poster="videos/demo-10.jpg" aria-label="Tracked mower — Grass cutting beneath an overpass">
+      <source src="videos/demo-10.mp4" type="video/mp4">
+      <a href="videos/demo-10.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Tracked mower" data-zh="履带式割草机">Tracked mower</span>
+      <h3 data-en="Grass cutting beneath an overpass" data-zh="高架桥下割草作业">Grass cutting beneath an overpass</h3>
+      <div class="demo-meta"><span>0:10</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20grass%20cutting%20beneath%20an%20overpass%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" id="demo-video-11" data-demo-type="tracked">
+    <video controls playsinline preload="none" poster="videos/demo-11.jpg" aria-label="Open-frame tracked mower — Dense vegetation and field clearing">
+      <source src="videos/demo-11.mp4" type="video/mp4">
+      <a href="videos/demo-11.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Open-frame tracked mower" data-zh="开放式履带割草机">Open-frame tracked mower</span>
+      <h3 data-en="Dense vegetation and field clearing" data-zh="荒地茂密杂草清理">Dense vegetation and field clearing</h3>
+      <div class="demo-meta"><span>0:57</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20dense%20vegetation%20and%20field%20clearing%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" id="demo-video-13" data-demo-type="tracked">
+    <video controls playsinline preload="none" poster="videos/demo-13.jpg" aria-label="Compact tracked mower — Orchard row mowing">
+      <source src="videos/demo-13.mp4" type="video/mp4">
+      <a href="videos/demo-13.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Compact tracked mower" data-zh="紧凑型履带割草机">Compact tracked mower</span>
+      <h3 data-en="Orchard row mowing" data-zh="果园行间割草作业">Orchard row mowing</h3>
+      <div class="demo-meta"><span>0:54</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20orchard%20row%20mowing%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" data-demo-type="wheeled" id="demo-wheeled">
     <video controls playsinline preload="none" poster="videos/demo-03.jpg" aria-label="Wheeled mower — Mowing between trees">
       <source src="videos/demo-03.mp4" type="video/mp4">
       <a href="videos/demo-03.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
@@ -81,7 +157,7 @@
       <div class="demo-meta"><span>0:44</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20wheeled%20mower%20demonstration.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this mower ↗" data-zh="咨询这款设备 ↗">Inquire about this mower ↗</a></div>
     </div>
   </article>
-  <article class="demo-card" id="demo-wheeled-2">
+  <article class="demo-card" data-demo-type="wheeled" id="demo-wheeled-2">
     <video controls playsinline preload="none" poster="videos/demo-04.jpg" aria-label="Wheeled mower — Grass cutting and clearing a path">
       <source src="videos/demo-04.mp4" type="video/mp4">
       <a href="videos/demo-04.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
@@ -89,6 +165,16 @@
     <div class="demo-info"><span class="category" data-en="Wheeled mower" data-zh="轮式割草机">Wheeled mower</span>
       <h3 data-en="Grass cutting and clearing a path" data-zh="草地通道清理">Grass cutting and clearing a path</h3>
       <div class="demo-meta"><span>0:39</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20wheeled%20mower%20demonstration.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this mower ↗" data-zh="咨询这款设备 ↗">Inquire about this mower ↗</a></div>
+    </div>
+  </article>
+  <article class="demo-card" id="demo-video-12" data-demo-type="field">
+    <video controls playsinline preload="none" poster="videos/demo-12.jpg" aria-label="Mowing equipment — Corn stalk clearing demonstration">
+      <source src="videos/demo-12.mp4" type="video/mp4">
+      <a href="videos/demo-12.mp4" data-en="Open video" data-zh="打开视频">Open video</a>
+    </video>
+    <div class="demo-info"><span class="category" data-en="Mowing equipment" data-zh="割草清理设备">Mowing equipment</span>
+      <h3 data-en="Corn stalk clearing demonstration" data-zh="玉米秸秆清理展示">Corn stalk clearing demonstration</h3>
+      <div class="demo-meta"><span>0:24</span><a href="https://wa.me/12077170672?text=Hello%2C%20I%20watched%20your%20corn%20stalk%20clearing%20demonstration%20video.%20Please%20send%20specifications%20and%20quotation." target="_blank" rel="noopener" data-en="Inquire about this equipment ↗" data-zh="咨询这款设备 ↗">Inquire about this equipment ↗</a></div>
     </div>
   </article>
  </div>
@@ -145,6 +231,24 @@ grid.addEventListener('click', e => {
 render();
 const demos = [...document.querySelectorAll('.demo-card video')];
 demos.forEach(video => video.addEventListener('play', () => demos.forEach(other => { if(other !== video) other.pause(); })));
+const demoFilters = [...document.querySelectorAll('[data-demo-filter]')];
+function filterDemos(type) {
+ demoFilters.forEach(button => {
+  const active = button.dataset.demoFilter === type;
+  button.classList.toggle('active', active);
+  button.setAttribute('aria-pressed', String(active));
+ });
+ document.querySelectorAll('.demo-card').forEach(card => {
+  const hide = type !== 'all' && card.dataset.demoType !== type;
+  if (hide) card.querySelector('video').pause();
+  card.hidden = hide;
+ });
+}
+demoFilters.forEach(button => button.addEventListener('click', () => filterDemos(button.dataset.demoFilter)));
+grid.addEventListener('click', event => {
+ if (event.target.closest('.related-demo')) filterDemos('all');
+});
+
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;render();}));
 document.getElementById('langToggle').addEventListener('click',()=>{
  lang=lang==='en'?'zh':'en';document.documentElement.lang=lang;document.getElementById('langToggle').textContent=lang==='en'?'中文':'English';
