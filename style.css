@@ -39,3 +39,13 @@
 .demo-filter.active{background:#263a2d;color:#fff;border-color:#263a2d}
 .demo-filter:focus-visible{outline:2px solid #526b28;outline-offset:3px}
 .demo-card[hidden]{display:none!important}
+
+/* Quotation cards: price display in RMB per unit */
+.pricing-note{margin:-6px 0 20px;color:#526356;font-size:12px;line-height:1.6}
+.product-pricing{display:flex;flex-direction:column;margin-top:15px;background:#f0f4ed;border:1px solid #e0e8d9;padding:11px 12px;gap:9px;border-radius:5px}
+.price-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#425347;line-height:1.45}
+.price-row strong{white-space:nowrap;font-size:16px;font-variant-numeric:tabular-nums;color:#1e3e2a;font-weight:800}
+.market-price{border-top:1px solid #dce5d6;padding-top:8px}
+.market-price strong{font-size:14px;color:#415d36;font-weight:700}
+.price-unlisted{color:#526356;font-size:12px}
+@media(max-width:540px){.product-pricing{padding:12px 14px}.pricing-note{font-size:12px}}
